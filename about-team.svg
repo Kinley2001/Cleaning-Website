@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <!-- Background bubbles -->
+  <circle cx="340" cy="40" r="30" fill="#4DB6A3" opacity="0.15"/>
+  <circle cx="60" cy="280" r="20" fill="#C9A84C" opacity="0.15"/>
+  <circle cx="380" cy="280" r="14" fill="#4DB6A3" opacity="0.2"/>
+
+  <!-- Floor -->
+  <ellipse cx="200" cy="290" rx="160" ry="14" fill="#2E8B7A" opacity="0.1"/>
+
+  <!-- Bucket -->
+  <rect x="130" y="210" width="50" height="40" rx="6" fill="#2E8B7A"/>
+  <rect x="127" y="208" width="56" height="10" rx="5" fill="#25756A"/>
+  <path d="M145 218 Q155 230 165 218" stroke="#4DB6A3" stroke-width="2" fill="none"/>
+  <!-- Bucket handle -->
+  <path d="M140 210 Q155 195 170 210" stroke="#4DB6A3" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Water in bucket -->
+  <ellipse cx="155" cy="215" rx="20" ry="5" fill="#4DB6A3" opacity="0.6"/>
+
+  <!-- Mop stick -->
+  <rect x="195" y="80" width="8" height="160" rx="4" fill="#C9A84C"/>
+  <!-- Mop head -->
+  <path d="M175 230 Q199 240 223 230 Q199 260 175 230" fill="#4DB6A3" opacity="0.8"/>
+  <path d="M178 232 L178 255 M186 233 L185 258 M194 234 L194 260 M202 234 L203 260 M210 233 L211 257 M218 232 L219 253" stroke="#2E8B7A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Person body -->
+  <!-- Shoes -->
+  <ellipse cx="165" cy="276" rx="16" ry="7" fill="#1A1A2E"/>
+  <ellipse cx="225" cy="276" rx="16" ry="7" fill="#1A1A2E"/>
+  <!-- Pants legs -->
+  <rect x="150" y="220" width="28" height="58" rx="12" fill="#3D3D5C"/>
+  <rect x="212" y="220" width="28" height="58" rx="12" fill="#3D3D5C"/>
+  <!-- Torso / uniform -->
+  <rect x="145" y="140" width="100" height="90" rx="18" fill="#2E8B7A"/>
+  <!-- Apron -->
+  <rect x="162" y="155" width="66" height="65" rx="10" fill="white" opacity="0.3"/>
+  <!-- Collar -->
+  <path d="M170 140 Q195 155 220 140" fill="white" opacity="0.4"/>
+  <!-- Arms -->
+  <rect x="110" y="145" width="38" height="22" rx="11" fill="#2E8B7A" transform="rotate(-20 129 156)"/>
+  <rect x="240" y="145" width="38" height="22" rx="11" fill="#2E8B7A" transform="rotate(20 259 156)"/>
+  <!-- Hands -->
+  <circle cx="108" cy="170" r="13" fill="#FAD7A0"/>
+  <circle cx="282" cy="165" r="13" fill="#FAD7A0"/>
+  <!-- Head -->
+  <circle cx="195" cy="108" r="36" fill="#FAD7A0"/>
+  <!-- Hair -->
+  <path d="M163 94 Q195 62 227 94 Q220 80 195 76 Q170 80 163 94" fill="#1A1A2E"/>
+  <!-- Eyes -->
+  <circle cx="184" cy="107" r="5" fill="#1A1A2E"/>
+  <circle cx="207" cy="107" r="5" fill="#1A1A2E"/>
+  <circle cx="186" cy="105" r="2" fill="white"/>
+  <circle cx="209" cy="105" r="2" fill="white"/>
+  <!-- Smile -->
+  <path d="M183 120 Q195 132 208 120" stroke="#1A1A2E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Cheeks -->
+  <circle cx="176" cy="118" r="7" fill="#F1948A" opacity="0.4"/>
+  <circle cx="215" cy="118" r="7" fill="#F1948A" opacity="0.4"/>
+  <!-- Cap -->
+  <ellipse cx="195" cy="76" rx="38" ry="9" fill="#25756A"/>
+  <rect x="162" y="60" width="66" height="20" rx="10" fill="#2E8B7A"/>
+  <!-- Cap logo -->
+  <text x="189" y="74" font-size="10" fill="white" font-weight="bold">✦</text>
+
+  <!-- Sparkles floating -->
+  <text x="50" y="120" font-size="18" fill="#C9A84C" opacity="0.7">✦</text>
+  <text x="320" y="160" font-size="14" fill="#4DB6A3" opacity="0.7">✦</text>
+  <text x="80" y="200" font-size="10" fill="#4DB6A3" opacity="0.5">✦</text>
+  <text x="350" y="100" font-size="12" fill="#C9A84C" opacity="0.6">✦</text>
+
+  <!-- Bubbles / cleaning effect -->
+  <circle cx="250" cy="200" r="8" stroke="#4DB6A3" stroke-width="2" fill="none" opacity="0.5"/>
+  <circle cx="270" cy="185" r="5" stroke="#4DB6A3" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <circle cx="255" cy="172" r="6" stroke="#2E8B7A" stroke-width="1.5" fill="none" opacity="0.4"/>
+</svg>
